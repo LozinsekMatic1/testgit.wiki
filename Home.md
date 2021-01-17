@@ -12,3 +12,6 @@ Spletna trgovina je mesto v katerem lahko nakopujete kar v odobu vaše domače s
 Pri nas lahko nakopuje kdorkoli, kjer koli in kadarkoli. Če pa se registrirate v našo tgovino pa dobiste še dodatne popuste na določene artikle in mnoge druge ugodnosti.<br>
 <b>Naj se nakupovanje začne!</b>
 
+<h3>Uporabni linki<h3>
+<a href ="https://www.nike.com/si/">Nike.si</a><br>
+<a href =https://www.aboutyou.si/>About you</a>
